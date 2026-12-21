@@ -1,16 +1,17 @@
-# This is a sample Python script.
+"""Application entry point wiring Domain and UI layers."""
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
-
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+import tkinter as tk
+from domain.proofs_catalog import build_euclid_book_1
+from ui.app_window import EuclidElementsApp
 
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+def main() -> None:
+    """Launch the Euclid's Elements interactive desktop application."""
+    root = tk.Tk()
+    tree = build_euclid_book_1()
+    EuclidElementsApp(root, tree)
+    root.mainloop()
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+
+if __name__ == "__main__":
+    main()
