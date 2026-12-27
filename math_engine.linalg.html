@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module math_engine.linalg</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="math_engine.html" class="white">math_engine</a>.linalg</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:///c:/users/flora%20andrei/documents/proiecte%20laborator%20metode%20avansate%20de%20programare%20anul%201%202026/euclid%20assignment/math_engine/linalg.py">c:\users\flora andrei\documents\proiecte laborator metode avansate de programare anul 1 2026\euclid assignment\math_engine\linalg.py</a></td></tr></table>
+    <p><span class="code">From-scratch&nbsp;Linear&nbsp;Algebra&nbsp;&amp;&nbsp;Analytic&nbsp;Geometry&nbsp;solvers&nbsp;for&nbsp;Euclidean&nbsp;constructions.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="math.html">math</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Classes</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="builtins.html#object">builtins.object</a>
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="math_engine.linalg.html#Matrix2x2">Matrix2x2</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="Matrix2x2">class <strong>Matrix2x2</strong></a>(<a href="builtins.html#object">builtins.object</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#Matrix2x2">Matrix2x2</a>(a:&nbsp;float,&nbsp;b:&nbsp;float,&nbsp;c:&nbsp;float,&nbsp;d:&nbsp;float)&nbsp;-&amp;gt;&nbsp;None<br>
+&nbsp;<br>
+2x2&nbsp;Matrix&nbsp;implementation&nbsp;for&nbsp;solving&nbsp;linear&nbsp;systems&nbsp;Ax&nbsp;=&nbsp;b&nbsp;via&nbsp;Cramer's&nbsp;rule.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn">Methods defined here:<br>
+<dl><dt><a name="Matrix2x2-__init__"><strong>__init__</strong></a>(self, a: float, b: float, c: float, d: float) -&gt; None</dt><dd><span class="code">Initialize&nbsp;self.&nbsp;&nbsp;See&nbsp;help(type(self))&nbsp;for&nbsp;accurate&nbsp;signature.</span></dd></dl>
+
+<dl><dt><a name="Matrix2x2-determinant"><strong>determinant</strong></a>(self) -&gt; float</dt><dd><span class="code">Compute&nbsp;det(A)&nbsp;=&nbsp;ad&nbsp;-&nbsp;bc.</span></dd></dl>
+
+<dl><dt><a name="Matrix2x2-solve"><strong>solve</strong></a>(self, rhs_x: float, rhs_y: float) -&gt; tuple[float, float]</dt><dd><span class="code">Solve&nbsp;2x2&nbsp;system&nbsp;Ax&nbsp;=&nbsp;rhs.&nbsp;Raises&nbsp;DegenerateGeometryError&nbsp;if&nbsp;singular.</span></dd></dl>
+
+<hr>
+Data descriptors defined here:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">dictionary&nbsp;for&nbsp;instance&nbsp;variables</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">list&nbsp;of&nbsp;weak&nbsp;references&nbsp;to&nbsp;the&nbsp;object</span></dd>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-circle_intersections"><strong>circle_intersections</strong></a>(c1: Complex2D, r1: float, c2: Complex2D, r2: float) -&gt; tuple[Complex2D, Complex2D]</dt><dd><span class="code">Compute&nbsp;the&nbsp;two&nbsp;intersection&nbsp;points&nbsp;of&nbsp;circles&nbsp;(c1,&nbsp;r1)&nbsp;and&nbsp;(c2,&nbsp;r2).</span></dd></dl>
+ <dl><dt><a name="-line_intersection"><strong>line_intersection</strong></a>(p1: Complex2D, p2: Complex2D, p3: Complex2D, p4: Complex2D) -&gt; Complex2D</dt><dd><span class="code">Find&nbsp;intersection&nbsp;point&nbsp;of&nbsp;line&nbsp;(p1,&nbsp;p2)&nbsp;and&nbsp;line&nbsp;(p3,&nbsp;p4).</span></dd></dl>
+</td></tr></table>
+</body></html>
